@@ -1,1 +1,4 @@
-Welcome to the Corr_cub3d wiki!
+# cub3d wiki!
+
+## Resumer
+- [Subject Notes Taking](subject_nt.md)
